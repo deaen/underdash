@@ -78,6 +78,10 @@ CCMenu* utMenuItemLayer::createExtraMenu(CCNode* target) {
         auto globedSelector = typeinfo_cast<CCMenuItem*>(target->getChildByIDRecursive("dankmeme.globed2/main-menu-button"))->m_pfnSelector;
         utButton::create("Globed", target, globedSelector, "ut-globed-button"_spr, menu);
     }
+    if (typeinfo_cast<CCMenuItem*>(target->getChildByIDRecursive("deaen.gdrivebackup/gdrive-bottom-button")) != nullptr && Mod::get()->getSettingValue<bool>("gdrivebackup")) {
+        auto globedSelector = typeinfo_cast<CCMenuItem*>(target->getChildByIDRecursive("deaen.gdrivebackup/gdrive-bottom-button"))->m_pfnSelector;
+        utButton::create("GDrive", target, globedSelector, "ut-gdrivebackup-button"_spr, menu);
+    }
     if (Mod::get()->getSettingValue<bool>("achievements")) utButton::create("Achievements", target, menu_selector(MenuLayer::onAchievements), "ut-achievements-button"_spr, menu);
     if (Mod::get()->getSettingValue<bool>("stats")) utButton::create("Stats", target, menu_selector(MenuLayer::onStats), "ut-stats-button"_spr, menu);
     if (Mod::get()->getSettingValue<bool>("search")) utButton::create("Search", target, menu_selector(CreatorLayer::onOnlineLevels), "ut-search-button"_spr, menu);

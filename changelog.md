@@ -1,4 +1,8 @@
 # v1.4.0
+- Updated for GD version 2.209
+- Added a GDriveBackup shortcut button
+
+# v1.4.0
 - Added the option to show the normal GD menu instead of underdash on launch
 
 # v1.3.1

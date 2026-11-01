@@ -28,7 +28,7 @@ class $modify(MyMenuLayer, MenuLayer) {
 
     void createUtMenu() {
         // CREATE CLASSIC MENU BUTTON
-        auto utMenuButton = CCMenuItemSpriteExtra::create(CircleButtonSprite::createWithSprite("soul.png"_spr, 0.9f), this, menu_selector(MyMenuLayer::onShowUtMenu));
+        auto utMenuButton = CCMenuItemSpriteExtra::create(CircleButtonSprite::createWithSprite("soul.png"_spr, .9f, CircleBaseColor::Green, CircleBaseSize::MediumAlt), this, menu_selector(MyMenuLayer::onShowUtMenu));
         auto menu = this->getChildByID("bottom-menu");
         menu->addChild(utMenuButton);
         utMenuButton->setID("utMenuButton"_spr);
@@ -128,4 +128,4 @@ class $modify(LoadingLayer) {
 };
 
 
-// hello deaen from the future here, what the fuck?
+// hello deaen from the future here, what the fuck
