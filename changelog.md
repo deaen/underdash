@@ -1,5 +1,5 @@
-# v1.4.0
-- Updated for GD version 2.209
+# v1.5.0
+- Updated for GD version 2.2091 & Geode v6
 - Added a GDriveBackup shortcut button
 
 # v1.4.0

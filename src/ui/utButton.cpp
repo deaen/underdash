@@ -1,10 +1,10 @@
 #include "utButton.hpp"
 
 
-utButton* utButton::create(gd::string bttnText, CCObject* target, SEL_MenuHandler callback, std::string id, CCMenu* menu) {
+utButton* utButton::create(std::string bttnText, CCObject* target, SEL_MenuHandler callback, std::string id, CCMenu* menu) {
     auto ret = new utButton();
 
-    auto ButtonLabel = CCLabelBMFont::create(bttnText.c_str(), "utFont.fnt"_spr);
+    auto ButtonLabel = Label::create(bttnText.c_str(), "utFont.fnt"_spr);
 
     if (ret && ret->init(ButtonLabel, nullptr, target, callback)) {
         ret->autorelease();

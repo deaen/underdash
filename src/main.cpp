@@ -115,17 +115,14 @@ class $modify(LoadingLayer) {
         if (!playSfx) { FMODAudioEngine::sharedEngine()->playEffect("loading_sfx.ogg"_spr); playSfx = true; }
 
         if (this->getChildByIDRecursive("geode-small-label") != nullptr) {
-            auto geodeLabel = typeinfo_cast<CCLabelBMFont*>(this->getChildByIDRecursive("geode-small-label"));
-            geodeLabel->setFntFile("utFont.fnt"_spr);
+            auto geodeLabel = typeinfo_cast<Label*>(this->getChildByIDRecursive("geode-small-label"));
+            geodeLabel->setFont("utFont.fnt"_spr);
             geodeLabel->setVisible(true);
         }
         if (this->getChildByIDRecursive("geode-small-label-2") != nullptr) {
-            auto geodeLabel = typeinfo_cast<CCLabelBMFont*>(this->getChildByIDRecursive("geode-small-label-2"));
-            geodeLabel->setFntFile("utFont.fnt"_spr);
+            auto geodeLabel = typeinfo_cast<Label*>(this->getChildByIDRecursive("geode-small-label-2"));
+            geodeLabel->setFont("utFont.fnt"_spr);
             geodeLabel->setVisible(true);
         }
     }
 };
-
-
-// hello deaen from the future here, what the fuck
