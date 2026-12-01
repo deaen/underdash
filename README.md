@@ -1,14 +1,18 @@
-<img src="https://github.com/deaen/underdash/blob/main/logo.png" width="100px">
+<div align="center">
+<img src="logo.png" style="width:100px"/>
+<h1>UNDERDASH</h1>
+<h3>Make your GD Menu look straight outta Undertale!</h3>
 
-# UNDERDASH
-### **Make your GD Menu look straight outta Undertale!**
+![Downloads](https://api.geode-sdk.org/v1/mods/deaen.underdash/status_badge?stat=downloads)
+![Mod Version](https://api.geode-sdk.org/v1/mods/deaen.underdash/status_badge?stat=version)
+![GD Version](https://api.geode-sdk.org/v1/mods/deaen.underdash/status_badge?stat=gd_version)
+![Geode Version](https://api.geode-sdk.org/v1/mods/deaen.underdash/status_badge?stat=geode_version)
 
-<img src="https://github.com/deaen/underdash/blob/main/screenshot.png">
-
+<img src="screenshot.png">
+</div>
 
 
 It's pretty cool !! Also includes a custom menu remix ! Wow ! Look at all the stuff you can do below:
-
 ## Customize!!
 you can:
 - Pick which of your icons show up on the menu!
@@ -17,5 +21,6 @@ you can:
 That's it!! Hope you enjoy!!
 
 [Download here!](https://geode-sdk.org/mods/deaen.underdash)
+
 ---
 ##### *Undertale and it's assets are owned by toby fox! if you somehow haven't played it yet, [check it out!](https://store.steampowered.com/app/391540/Undertale/)*
